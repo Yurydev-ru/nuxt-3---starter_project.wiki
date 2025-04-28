@@ -1,5 +1,10 @@
-                                                  #Starter-project --- NuxtJs V-3.17 
+                                                  # Starter-project NuxtJs v3.17 
                                                     
-                                    NuxtJs _v.3.17   _SCSS  _TypeScript   _MarkDown   _Eslint v.9  _Stylistic
+                                   **1. >  NuxtJs _v.3.17 **
+**1. >                                     SCSS**
+**1. >                                     TypeScript**
+**1. >                                     MarkDown**
+**1. >                                     Eslint v.9  **
+**1. >                                     Stylistic**
 
 
