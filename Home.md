@@ -1,4 +1,7 @@
-                                                  ## Starter-project NuxtJs v3.17 
+                                                  
+# **Starter-project NuxtJs v3.17**
+***
+ 
                                                     
 ### **NuxtJs _v.3.17**
 **### SCSS**
